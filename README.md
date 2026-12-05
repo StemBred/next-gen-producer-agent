@@ -1,58 +1,63 @@
 # Next-Gen Producer Agent
 
-**Start your next-gen producer agent today, starting with Akai's newly opened-up MPC lineup.**
-Build your own coding agent that's an expert on *your* MPC.
+**Build your own coding agent that's an expert on *your* MPC.**
 
-This is the starter kit for the StemBred series *Hello World: Make Your Own MPC Mods*. You set up a coding agent, teach it about your Akai MPC Sample, and then make the MPC do new things together, one small feature at a time, in plain language.
+This is the starter kit for the StemBred series *Hello World: Make Your Own MPC Mods*. You set up a coding agent, it learns your Akai MPC Sample, and together you make the MPC do new things, one small feature at a time, in plain language. You stay the producer: you direct and approve, your agent builds, tests and reports back.
 
-## 📺 Start with the videos
-The video series is the place to start: it walks you through putting all the pieces together, step by step.
-- **Part 1: Set up your agent from scratch**: *video link coming soon*
+## 📺 Start with the video
+- **Part 1: Get your primary agent set up**: *video link coming soon*
 
-New here from a video? Welcome. Everything the videos ask you to grab is below.
-
-## ⬇️ Step 1: get `seed.md`
-**[Open seed.md](seed.md)**, then click the **Download raw file** button (the ⬇ icon at the top right of the file).
-Save it into your project folder (see *Set up* below). Do the same with **[mpc-sample-proven.md](mpc-sample-proven.md)**, but put that one in your `inputs` folder. It's what our agent already proved on the MPC Sample, so yours doesn't start from zero.
-
-## The idea
-- **You describe, your agent builds.** You say what you want in your own words. Your agent writes a short spec, you approve it, then it builds and tests it.
-- **Layer by layer, like a beat.** Part 1 of the series makes small changes to the MPC's **stock** software, so you learn the pattern and build confidence. A reboot always brings back stock.
-- **Your agent grows with you.** Its rules, memories and features live in your project folder. Every session picks up where the last one stopped.
-- **Open prompt, roll your own.** Copy what we typed if you get stuck, but the goal is that you build *your* ideas.
-
-## Before you start
-1. **Your agent's home: Google Drive for desktop**, or any synced folder that shows up as a regular folder on your computer. Its files and memory live there, so they're backed up. Optional, but highly recommended: [Use Google Drive for desktop](https://support.google.com/drive/answer/10838124)
-2. **Claude Code**, installed and signed in. That's the agent. You need at least a **Claude Pro** plan: [Claude Code quickstart](https://code.claude.com/docs/en/quickstart). Other agents exist, but this series focuses first on Claude Code.
-3. **An MPC Sample**, a **USB-C data cable** (charge-only cables won't work), and a **spare SD card you can erase**. The card is where your agent puts its work; take it out and your MPC is stock.
-4. **Context from Akai**, from [Akai's MPC Sample downloads page](https://www.akaipro.com/downloads-and-support/downloads/?product=MPC%20Sample):
-   - the **MPC Sample user guide** (PDF): the user's side, every screen, button and workflow;
-   - the **MPC Sample firmware updater**: the system side, the operating system and software the MPC runs. Your agent only *reads* it. Never run it as part of this series.
-5. **Two files from this repo**: [`seed.md`](seed.md) turns a fresh agent into your MPC agent, and [`mpc-sample-proven.md`](mpc-sample-proven.md) is what our agent already proved, so yours doesn't start from zero (see Step 1 above).
+## What you need
+- **A computer** (Windows, Mac or Linux) and a **Claude Pro** plan (or higher).
+- **Claude Code**, installed and logged in. **We're starting with Claude Code:** [Claude Code quickstart](https://code.claude.com/docs/en/quickstart). Log in with your plan. If your computer has an `ANTHROPIC_API_KEY` set, Claude Code can bill that instead, so check with `/status`.
+- **An MPC Sample on 1.4.** Not on 1.4 yet? Update it yourself with Akai's steps on [Akai's MPC Sample downloads page](https://www.akaipro.com/downloads-and-support/downloads/?product=MPC%20Sample). Updating your MPC is your call.
+- **Developer Mode turned on** before you start: **MIDI Config** (SHIFT + PAD 8) → **Dev Enhancements (Beta)** → read Akai's warning → **Developer Mode** on.
+- **A USB-C cable that carries data**, not just charge.
+- **Akai's MPC Sample user guide** (PDF), from the same downloads page.
+- *For later parts:* a spare SD card you can erase. Your first feature doesn't touch the card.
 
 ## Set up (2 minutes)
+1. **Make one folder for your agent**, for example `My-MPC-Agent`. This is your agent's home.
+2. **Want a backup?** Put the folder inside OneDrive, Google Drive or iCloud Drive, and keep it **available offline**, so the files are always on your computer:
+   - OneDrive: right-click the folder → **Always keep on this device**
+   - Google Drive (desktop app): right-click → **Available offline**
+   - iCloud Drive: right-click → **Keep Downloaded**
+3. **Download the starter kit** into that folder: **[My-MPC-Agent.zip](https://github.com/StemBred/next-gen-producer-agent/releases/latest/download/My-MPC-Agent.zip)**, and unzip it there (or let your agent do it in step 6). Download **Akai's user guide PDF** into that folder too.
+
+Once unzipped, your folder has:
 ```
-My-MPC-Agent/          ← one folder, inside your synced folder
-├─ seed.md             ← from this repo
+My-MPC-Agent/                 ← your folder
+├─ seed.md                    ← turns a fresh agent into your MPC agent
 └─ inputs/
-    ├─ MPC Sample user guide (PDF)
-    ├─ MPC Sample firmware updater
-    └─ mpc-sample-proven.md   ← from this repo: what our agent already proved
+    ├─ MPC Sample user guide (PDF)   ← your agent moves it here
+    ├─ mpc-sample-proven.md   ← what our agent already proved, so yours doesn't start from zero
+    └─ akai-sources.md        ← official links and 1.4 notes
 ```
-Plug your MPC into the computer with the USB-C data cable and power it on, on its normal screen (**not in SD Card mode**). Then open a terminal in `My-MPC-Agent`, start Claude Code (`claude`), and type something like:
+4. **Plug in your MPC** with the data cable, on its normal screen (**not in SD Card mode**).
+5. **Start Claude Code in your folder**: open a terminal in the folder that has `seed.md` (or the zip) and type `claude`. Always start it from this same folder, so your agent finds its rules and memories every time.
+6. Tell it:
 
-> Read seed.md. You're my MPC agent now. Set yourself up.
+> Unzip My-MPC-Agent.zip here. Then read seed.md. You're my MPC agent now. Set yourself up.
 
-From there, follow along with the [videos](#-start-with-the-videos). Your agent builds out the rest of the folder with you.
+(Already unzipped? Leave out the first sentence.)
 
-**The prompts we type in the videos are in [prompts.md](prompts.md),** so you can copy them if you get stuck. Saying it in your own words works too.
+Your agent builds out the rest of the folder with you, checks your MPC, and then you're ready for your first feature. Talk to it in your own words.
 
-## Community resources
-- [open-mpc](https://github.com/open-mpc): a community open-source (MIT) project documenting how MPC devices work, the MPC Sample included. It's a helpful map, not official, so your agent checks its claims.
+## The idea
+- **You describe, your agent builds.** Your agent researches, shows you a plan, and builds and tests it once you approve.
+- **Layer by layer, like a beat.** Part 1 makes small changes to the MPC's **stock** software. A reboot always brings back stock.
+- **Your agent grows with you.** Its rules, memories and features live in your project folder. Every session picks up where the last one stopped.
+- **Open prompt, roll your own.** The goal is that you build *your* ideas.
+
+## Official sources
+- Akai: [MPC Sample downloads](https://www.akaipro.com/downloads-and-support/downloads/?product=MPC%20Sample) · [1.4.0 release notes](https://cdn.inmusicbrands.com/akai/sample/MPC%20Sample%201.4.0%20Release%20Notes.pdf) · [MPC Plugin SDK](https://github.com/inmusic-software/mpc-plugin-builder-sdk)
+- Akai's videos: [1.4 Walkthrough](https://youtu.be/o71y_569CtE) · [1.4 Developer Enhancements](https://youtu.be/0g5Hacwkqkg)
+- Community: [open-mpc](https://github.com/open-mpc), an open-source (MIT) map of how MPC devices work. Helpful, not official, so your agent checks its claims.
 
 ## Safety
-- Filmed on MPC Sample firmware **1.3.x**. Don't update your firmware for this series; updates get their own episode.
-- Our changes run from the SD card and from memory. Power off and remove the card, and the MPC boots stock.
+- This series starts from MPC Sample **1.4**. Treat the update as one-way: we haven't tested going back.
+- **Developer Mode gives full control of your MPC over USB, and it accepted a login with no password on ours.** Use it only on your own computer, and turn it off when you're done. It stays on through a reboot.
+- What we try live runs from memory, so a restart clears it. Mods you keep (later parts) load from the SD card: power off and remove it, and none of them load.
 - Back up your projects and your card before experimenting. You use this at your own risk.
 
 ---

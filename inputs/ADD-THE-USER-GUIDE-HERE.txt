@@ -1,0 +1,3 @@
+Put Akai's MPC Sample user guide (PDF) in this folder.
+Get it from https://www.akaipro.com/downloads-and-support/downloads/?product=MPC%20Sample
+You can delete this note afterwards.
