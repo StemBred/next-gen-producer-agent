@@ -71,6 +71,7 @@ agent-diary/     a short dated note per session: what we did, what we decided, w
 work/            scratch space (can be deleted)
 ```
 
+- **Get Akai's user guide first.** If there's no user guide PDF in `inputs/`, download it from Akai's own link in `inputs/akai-sources.md` and save it in `inputs/` with Akai's file name. Only from Akai's site. If the link doesn't work (Akai may have moved it), ask the learner to get it from Akai's downloads page, also listed there.
 - Create every folder at setup, each with a one-line `README.md` saying what it's for (except `inputs/`: it's read-only, so describe it in `CLAUDE.md` instead), so the learner can see the whole structure from the start and watch it fill up.
 - Then show the learner the tree and explain each folder in one sentence.
 - Keep `CLAUDE.md` short. It's an index plus rules; the details go in `memories/` and `features/`.

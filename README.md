@@ -13,7 +13,6 @@ This is the starter kit for the StemBred series *Hello World: Make Your Own MPC 
 - **An MPC Sample on 1.4.** Not on 1.4 yet? Update it yourself with Akai's steps on [Akai's MPC Sample downloads page](https://www.akaipro.com/downloads-and-support/downloads/?product=MPC%20Sample). Updating your MPC is your call.
 - **Developer Mode turned on** before you start: **MIDI Config** (SHIFT + PAD 8) → **Dev Enhancements (Beta)** → read Akai's warning → **Developer Mode** on.
 - **A USB-C cable that carries data**, not just charge.
-- **Akai's MPC Sample user guide** (PDF), from the same downloads page.
 - *For later parts:* a spare SD card you can erase. Your first feature doesn't touch the card.
 
 ## Set up (2 minutes)
@@ -22,14 +21,14 @@ This is the starter kit for the StemBred series *Hello World: Make Your Own MPC 
    - OneDrive: right-click the folder → **Always keep on this device**
    - Google Drive (desktop app): right-click → **Available offline**
    - iCloud Drive: right-click → **Keep Downloaded**
-3. **Download the starter kit** into that folder: **[My-MPC-Agent.zip](https://github.com/StemBred/next-gen-producer-agent/releases/latest/download/My-MPC-Agent.zip)**, and unzip it there (or let your agent do it in step 6). Download **Akai's user guide PDF** into that folder too.
+3. **Download the starter kit** into that folder: **[My-MPC-Agent.zip](https://github.com/StemBred/next-gen-producer-agent/releases/latest/download/My-MPC-Agent.zip)**, and unzip it there (or let your agent do it in step 6). Your agent downloads **Akai's user guide** (PDF) from Akai's site for you, so you don't need to.
 
 Once unzipped, your folder has:
 ```
 My-MPC-Agent/                 ← your folder
 ├─ seed.md                    ← turns a fresh agent into your MPC agent
 └─ inputs/
-    ├─ MPC Sample user guide (PDF)   ← your agent moves it here
+    ├─ MPC Sample user guide (PDF)   ← your agent downloads it from Akai
     ├─ mpc-sample-proven.md   ← what our agent already proved, so yours doesn't start from zero
     └─ akai-sources.md        ← official links and 1.4 notes
 ```
@@ -41,7 +40,7 @@ My-MPC-Agent/                 ← your folder
 
 (Already unzipped? Leave out the first sentence.)
 
-Your agent builds out the rest of the folder with you, checks your MPC, and then you're ready for your first feature. Talk to it in your own words.
+Your agent downloads Akai's user guide, builds out the rest of the folder with you, checks your MPC, and then you're ready for your first feature. Talk to it in your own words.
 
 ## The idea
 - **You describe, your agent builds.** Your agent researches, shows you a plan, and builds and tests it once you approve.

@@ -1,3 +1,4 @@
-Put Akai's MPC Sample user guide (PDF) in this folder.
-Get it from https://www.akaipro.com/downloads-and-support/downloads/?product=MPC%20Sample
+Akai's MPC Sample user guide (PDF) goes in this folder.
+Your agent downloads it for you at setup, from Akai's own link in akai-sources.md.
+Or get it yourself: https://www.akaipro.com/downloads-and-support/downloads/?product=MPC%20Sample
 You can delete this note afterwards.

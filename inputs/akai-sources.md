@@ -1,10 +1,11 @@
-# Where the official information is (read 2026-11-24, updated 2026-12-04)
+# Where the official information is (read 2026-11-24, updated 2026-12-05)
 
 > **Learner:** put this file in your `inputs` folder. **Agent:** check dates, and re-read a source before relying on it.
 
 | What | Where |
 |---|---|
 | User guide 1.4.0, and the updater if you need to get to 1.4 | [Akai's MPC Sample downloads page](https://www.akaipro.com/downloads-and-support/downloads/?product=MPC%20Sample) |
+| User guide 1.4.0 (RevA), direct link: the agent downloads it into `inputs/` at setup | [PDF at Akai](https://cdn.inmusicbrands.com/akai/sample/MPC%20Sample%20-%20User%20Guide%20-%20v1.4.0%20(RevA).pdf) |
 | 1.4.0 release notes | [PDF at Akai](https://cdn.inmusicbrands.com/akai/sample/MPC%20Sample%201.4.0%20Release%20Notes.pdf) |
 
 **Getting to 1.4.** The learner does this, following Akai's steps, plugged into power. The agent never runs an updater. Akai's notes say the web updater may miss 1.4. Treat it as one-way: we haven't tested going back.
