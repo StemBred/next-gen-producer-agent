@@ -37,7 +37,11 @@
 18. Finding MIDI ports: use names ("Control Surface"), not numbers. The numbers can change between versions.
 
 ## When the MPC won't answer over USB
-19. **Seen once on ours (2026-11-30):** the MPC showed up over USB, but its network came up **with no address**, so `192.168.155.1` didn't answer. The MPC's log said `usb0: Failed to configure DHCPv6 client: No medium found`. Our guess: it happens when the computer connects late, after the MPC has booted.
+19. **Seen on ours several times (first on 2026-11-30, and after restarts on 2026-12-05):** the MPC showed up over USB, but its network came up **with no address**, so `192.168.155.1` didn't answer. The MPC's log said `usb0: Failed to configure DHCPv6 client: No medium found`. Our guess: it happens when the computer connects late, after the MPC has booted.
 20. What worked for us: the MPC still answered on its **IPv6 link-local address** (`fe80::...`, found in the computer's neighbour table for the MPC's USB network adapter). Over SSH on that address, `ip addr add 192.168.155.1/28 dev usb0` put the normal address back, and we gave the computer `192.168.155.2/28` by hand. A reboot clears the MPC side.
-21. **Try the simple fix first. It worked for us twice (2026-12-04 and 2026-12-05):** unplug the USB cable **at the MPC end**, wait a few seconds, plug it back in, then check `192.168.155.1` again. If that doesn't help, restarting the MPC with the computer already connected is a guess we haven't tested. Changing the computer's network settings is the learner's decision: ask first, and set it back to automatic afterwards.
+21. **Try the simple fix first. It worked for us every time so far (2026-12-04, and twice on 2026-12-05, once right after a restart):** unplug the USB cable **at the MPC end**, wait a few seconds, plug it back in, then check `192.168.155.1` again. If that doesn't help, restarting the MPC with the computer already connected is a guess we haven't tested. Changing the computer's network settings is the learner's decision: ask first, and set it back to automatic afterwards.
 22. Check the cable and the hub port before blaming the MPC: on ours, a hub moved to a different laptop port gave the same "no answer" symptom.
+
+## Writing to the card
+23. **We write to the card over USB** (Developer Mode on, MPC on its normal screen, nothing being saved), then `sync` and read the files back. SD Card mode isn't needed.
+24. **Never mix the two ways.** On ours, the MPC side wrote to the card while the computer had it open in SD Card mode, and the card got corrupted (2026-11-06). One way at a time, always.
