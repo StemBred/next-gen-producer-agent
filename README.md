@@ -10,7 +10,7 @@ This is the starter kit for the StemBred series *Hello World: Make Your Own MPC 
 ## What you need
 - **A computer** (Windows, Mac or Linux) and a **Claude Pro** plan (or higher).
 - **Claude Code**, installed and logged in. **We're starting with Claude Code:** [Claude Code quickstart](https://code.claude.com/docs/en/quickstart). Log in with your plan. If your computer has an `ANTHROPIC_API_KEY` set, Claude Code can bill that instead, so check with `/status`.
-- **An MPC Sample on 1.4.** Not on 1.4 yet? Your agent offers to download Akai's updater for you, or get it yourself from [Akai's MPC Sample downloads page](https://www.akaipro.com/downloads-and-support/downloads/?product=MPC%20Sample). Either way, **you** run it, following [Akai's update steps](https://support.akaipro.com/en/support/solutions/articles/69000877649-mpc-sample-firmware-update). Updating your MPC is your call.
+- **Your MPC Sample already on 1.4.** This is a must. Not there yet? Update it first, yourself, with [Akai's update steps](https://support.akaipro.com/en/support/solutions/articles/69000877649-mpc-sample-firmware-update) (the updater is on [Akai's downloads page](https://www.akaipro.com/downloads-and-support/downloads/?product=MPC%20Sample)). Then come back.
 - **Developer Mode turned on** before you start: **MIDI Config** (SHIFT + PAD 8) → **Dev Enhancements (Beta)** → read Akai's warning → **Developer Mode** on.
 - **A USB-C cable that carries data**, not just charge.
 - *For later parts:* a spare SD card you can erase. Your first feature doesn't touch the card.
